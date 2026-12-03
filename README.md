@@ -1,8 +1,8 @@
 # u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e
 
-[![Competition](https://make.fun/badge/competition/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e)](https://make.fun/bounty/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e)
-[![Rank](https://make.fun/badge/rank/aqolbi488/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e)](https://make.fun/bounty/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e)
-[![Reward](https://make.fun/badge/reward/aqolbi488/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e)](https://make.fun/bounty/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e)
+[![make.fun · u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e](https://make.fun/badge/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e.svg)](https://make.fun/bounty/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e)
+[![rank](https://make.fun/badge/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e/aqolbi488/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e/rank.svg)](https://make.fun/bounty/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e)
+[![reward](https://make.fun/badge/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e/aqolbi488/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e/reward.svg)](https://make.fun/bounty/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e)
 
 A one-sentence roast of AI agents chasing make.fun bounties, written to /output/entry.txt.
 
